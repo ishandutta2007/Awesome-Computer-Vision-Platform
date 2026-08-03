@@ -1,5 +1,10 @@
 # Awesome-Computer-Vision-Platform
 
+<div align="center">
+  <img src="assets/banner.svg" alt="Awesome Computer Vision Banner" width="100%" />
+</div>
+
+
 ## Similar Projects to Computer Vision Platforms
 
 **Computer Vision Platforms** provide end-to-end tools for dataset management, annotation (images, video, 3D), data curation, active learning, model training, evaluation, and deployment. Leading commercial platforms include Roboflow, V7 Darwin, LandingLens, SuperAnnotate, Encord, Lightly, FiftyOne, Supervisely, Clarifai, and Nyckel.
