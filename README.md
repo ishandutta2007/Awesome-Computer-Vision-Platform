@@ -23,22 +23,16 @@ Below is a **curated list** of notable platforms and their open-source equivalen
 
 ## 🔓 Open-Source Software
 
-### Annotation & Labeling Platforms
-- **[CVAT](https://github.com/cvat-ai/cvat)** (Computer Vision Annotation Tool) — The leading open-source annotation platform for images, video, and 3D/LiDAR. Supports bounding boxes, polygons, masks, keypoints, tracking, auto-annotation (including SAM), team collaboration, and many export formats. MIT licensed and widely used in production.
-- **[Label Studio](https://github.com/HumanSignal/label-studio)** — Highly flexible, open-source multi-modal annotation platform (images, video, text, audio, time-series). Excellent for mixed workflows and custom labeling interfaces. Apache 2.0.
-- **[LabelMe](https://github.com/wkentaro/labelme)** — Popular open-source image annotation tool focused on polygonal annotations and classification.
-- Other solid options: VIA (VGG Image Annotator), Scalabel, and various specialized lightweight labelers.
-
-### Dataset Management, Curation & Visualization
-- **[FiftyOne](https://github.com/voxel51/fiftyone)** — Powerful open-source toolkit for dataset visualization, curation, evaluation, and model analysis. Integrates tightly with annotation tools and training pipelines. One of the best tools for understanding and improving computer vision datasets.
-- **[Datumaro](https://github.com/openvinotoolkit/datumaro)** — Open-source dataset management framework for building, transforming, analyzing, and converting computer vision datasets between formats.
-- Lightly open-source components / emerging open curation tools for embedding-based data selection.
-
-### Model Training & Frameworks
-- **[Ultralytics YOLO](https://github.com/ultralytics/ultralytics)** — Extremely popular open-source framework for object detection, segmentation, and classification with excellent tooling.
-- **[MMDetection](https://github.com/open-mmlab/mmdetection)** / **MMSegmentation** / **MMPose** (OpenMMLab) — Comprehensive open-source toolboxes for detection, segmentation, and pose estimation.
-- **[Detectron2](https://github.com/facebookresearch/detectron2)** — Facebook AI Research’s powerful object detection and segmentation library.
-- **[Hugging Face Transformers + Datasets](https://github.com/huggingface)** + community CV models — Broad ecosystem for training and sharing vision models.
+- **[Hugging Face Transformers](https://github.com/huggingface/transformers)** [![GitHub stars](https://img.shields.io/github/stars/huggingface/transformers?style=social&color=white)](https://github.com/huggingface/transformers/stargazers) — Broad ecosystem for training and sharing vision models, along with community CV models.
+- **[Ultralytics YOLO](https://github.com/ultralytics/ultralytics)** [![GitHub stars](https://img.shields.io/github/stars/ultralytics/ultralytics?style=social&color=white)](https://github.com/ultralytics/ultralytics/stargazers) — Extremely popular open-source framework for object detection, segmentation, and classification with excellent tooling.
+- **[Detectron2](https://github.com/facebookresearch/detectron2)** [![GitHub stars](https://img.shields.io/github/stars/facebookresearch/detectron2?style=social&color=white)](https://github.com/facebookresearch/detectron2/stargazers) — Facebook AI Research’s powerful object detection and segmentation library.
+- **[MMDetection](https://github.com/open-mmlab/mmdetection)** [![GitHub stars](https://img.shields.io/github/stars/open-mmlab/mmdetection?style=social&color=white)](https://github.com/open-mmlab/mmdetection/stargazers) / **MMSegmentation** / **MMPose** (OpenMMLab) — Comprehensive open-source toolboxes for detection, segmentation, and pose estimation.
+- **[Label Studio](https://github.com/HumanSignal/label-studio)** [![GitHub stars](https://img.shields.io/github/stars/HumanSignal/label-studio?style=social&color=white)](https://github.com/HumanSignal/label-studio/stargazers) — Highly flexible, open-source multi-modal annotation platform (images, video, text, audio, time-series). Excellent for mixed workflows and custom labeling interfaces. Apache 2.0.
+- **[CVAT](https://github.com/cvat-ai/cvat)** [![GitHub stars](https://img.shields.io/github/stars/cvat-ai/cvat?style=social&color=white)](https://github.com/cvat-ai/cvat/stargazers) (Computer Vision Annotation Tool) — The leading open-source annotation platform for images, video, and 3D/LiDAR. Supports bounding boxes, polygons, masks, keypoints, tracking, auto-annotation (including SAM), team collaboration, and many export formats. MIT licensed and widely used in production.
+- **[LabelMe](https://github.com/wkentaro/labelme)** [![GitHub stars](https://img.shields.io/github/stars/wkentaro/labelme?style=social&color=white)](https://github.com/wkentaro/labelme/stargazers) — Popular open-source image annotation tool focused on polygonal annotations and classification.
+- **[FiftyOne](https://github.com/voxel51/fiftyone)** [![GitHub stars](https://img.shields.io/github/stars/voxel51/fiftyone?style=social&color=white)](https://github.com/voxel51/fiftyone/stargazers) — Powerful open-source toolkit for dataset visualization, curation, evaluation, and model analysis. Integrates tightly with annotation tools and training pipelines. One of the best tools for understanding and improving computer vision datasets.
+- **[Datumaro](https://github.com/openvinotoolkit/datumaro)** [![GitHub stars](https://img.shields.io/github/stars/openvinotoolkit/datumaro?style=social&color=white)](https://github.com/openvinotoolkit/datumaro/stargazers) — Open-source dataset management framework for building, transforming, analyzing, and converting computer vision datasets between formats.
+- *Other notable options:* VIA (VGG Image Annotator), Scalabel, and various specialized lightweight labelers.
 
 ### Typical Open-Source Stack
 1. **Annotation** — CVAT or Label Studio
