@@ -4,6 +4,10 @@
   <img src="assets/banner.svg" alt="Awesome Computer Vision Banner" width="100%" />
 </div>
 
+<div align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+</div>
+
 Welcome to the ultimate directory of **Computer Vision Platforms** and **Open-Source CV Tools**. This curated repository helps ML engineers, developers, and researchers find the best solutions for dataset management, image and video annotation, dataset curation, active learning, neural network model training, evaluation, and deployment.
 
 
