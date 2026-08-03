@@ -1,8 +1,10 @@
-# Awesome-Computer-Vision-Platform
+# Awesome Computer Vision Platform: Curated List of SaaS & Open-Source CV Tools 🖼️🚀
 
 <div align="center">
   <img src="assets/banner.svg" alt="Awesome Computer Vision Banner" width="100%" />
 </div>
+
+Welcome to the ultimate directory of **Computer Vision Platforms** and **Open-Source CV Tools**. This curated repository helps ML engineers, developers, and researchers find the best solutions for dataset management, image and video annotation, dataset curation, active learning, neural network model training, evaluation, and deployment.
 
 
 ## 🤖 Similar Projects to Computer Vision Platforms
