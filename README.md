@@ -5,7 +5,7 @@
 </div>
 
 
-## Similar Projects to Computer Vision Platforms
+## 🤖 Similar Projects to Computer Vision Platforms
 
 **Computer Vision Platforms** provide end-to-end tools for dataset management, annotation (images, video, 3D), data curation, active learning, model training, evaluation, and deployment. Leading commercial platforms include Roboflow, V7 Darwin, LandingLens, SuperAnnotate, Encord, Lightly, FiftyOne, Supervisely, Clarifai, and Nyckel.
 
@@ -39,7 +39,7 @@ Below is a **curated list** of notable platforms and their open-source equivalen
 - **[Datumaro](https://github.com/openvinotoolkit/datumaro)** [![GitHub stars](https://img.shields.io/github/stars/openvinotoolkit/datumaro?style=social&color=white)](https://github.com/openvinotoolkit/datumaro/stargazers) — Open-source dataset management framework for building, transforming, analyzing, and converting computer vision datasets between formats.
 - *Other notable options:* VIA (VGG Image Annotator), Scalabel, and various specialized lightweight labelers.
 
-### Typical Open-Source Stack
+### 🛠️ Typical Open-Source Stack
 1. **Annotation** — CVAT or Label Studio
 2. **Dataset curation & exploration** — FiftyOne
 3. **Format conversion & management** — Datumaro
@@ -50,11 +50,11 @@ This combination gives teams full control over their data, no per-image or per-s
 
 ---
 
-**How to contribute**  
+**🤝 How to contribute**  
 Fork this repository, add a new project (with link + short description + category), and open a pull request.  
 Prefer actively maintained open-source projects related to computer vision annotation, dataset management, curation, or model training.
 
-**License**  
+**📄 License**  
 This list is public domain / CC0. Feel free to copy into your own awesome list or README.
 
 Star the projects you find useful — open-source computer vision tools empower teams to build high-quality models without vendor lock-in! 🖼️
