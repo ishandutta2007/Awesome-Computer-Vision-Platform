@@ -8,16 +8,18 @@ Below is a **curated list** of notable platforms and their open-source equivalen
 
 ## 🏢 SaaS / Hosted Platforms
 
-- **[Roboflow](https://roboflow.com/)** — Popular end-to-end computer vision platform for annotation, dataset management, training, and deployment with strong auto-labeling.
-- **[V7 Darwin](https://www.v7labs.com/)** — Advanced annotation and data operations platform, strong in video, medical, and complex CV workflows.
-- **[LandingLens](https://landing.ai/)** (Landing AI) — Computer vision platform focused on manufacturing and industrial inspection with data-centric AI tools.
-- **[SuperAnnotate](https://www.superannotate.com/)** — Enterprise annotation platform with workforce management, QA, and multi-modal support.
-- **[Encord](https://encord.com/)** — Data development platform for computer vision and multimodal AI, with strong active learning and curation.
-- **[Lightly](https://www.lightly.ai/)** — Data curation and active learning platform specializing in selecting the most valuable data for labeling.
-- **[FiftyOne](https://voxel51.com/fiftyone/)** (Voxel51) — Dataset visualization, curation, and model evaluation platform (also available as open source).
-- **[Supervisely](https://supervisely.com/)** — Full-stack computer vision platform for annotation, training, and deployment (offers community/self-hosted options).
-- **[Clarifai](https://www.clarifai.com/)** — End-to-end AI platform with computer vision model building, training, and deployment.
-- **[Nyckel](https://www.nyckel.com/)** — Simple, fast platform for training and deploying custom image and text classification models.
+| Platform | Description | Pricing | Free Tier Limit |
+| :--- | :--- | :--- | :--- |
+| **[Roboflow](https://roboflow.com/)** | Popular end-to-end computer vision platform for annotation, dataset management, training, and deployment with strong auto-labeling. | Core Plan starts at $99/mo ($79/mo billed annually) | Public Plan: All data public, up to 2 users, 250,000 images, 15 credits/mo |
+| **[V7 Darwin](https://www.v7labs.com/)** | Advanced annotation and data operations platform, strong in video, medical, and complex CV workflows. | Custom pricing (contact sales) | None |
+| **[LandingLens](https://landing.ai/)** | Computer vision platform focused on manufacturing and industrial inspection with data-centric AI tools. | Pay-as-you-go starts at $0.01/credit | Explore Plan: 1,000 credits/mo, non-commercial use |
+| **[SuperAnnotate](https://www.superannotate.com/)** | Enterprise annotation platform with workforce management, QA, and multi-modal support. | Starts at $62/user/mo (billed annually) / Custom | Free trial / Demo only |
+| **[Encord](https://encord.com/)** | Data development platform for computer vision and multimodal AI, with strong active learning and curation. | Custom pricing (contact sales) | None (Open-source Encord Active is free) |
+| **[Lightly](https://www.lightly.ai/)** | Data curation and active learning platform specializing in selecting the most valuable data for labeling. | Custom pricing (contact sales) | Free Python library (LightlyTrain) with no limits |
+| **[FiftyOne](https://voxel51.com/fiftyone/)** | Dataset visualization, curation, and model evaluation platform (also available as open source). | Custom pricing for Enterprise | Core FiftyOne is open-source and free (no limits) |
+| **[Supervisely](https://supervisely.com/)** | Full-stack computer vision platform for annotation, training, and deployment (offers community/self-hosted options). | Pro Plan starts at €199/mo | Community Plan: 5 GB storage, 10,000 files, 500 smart tool requests/day |
+| **[Clarifai](https://www.clarifai.com/)** | End-to-end AI platform with computer vision model building, training, and deployment. | Pay-As-You-Go with no minimum commitment | Community Plan: 1,000 operations/mo |
+| **[Nyckel](https://www.nyckel.com/)** | Simple, fast platform for training and deploying custom image and text classification models. | Usage-based pricing ($0.005/invoke) | Free Plan: 1,000 invokes/mo |
 
 ## 🔓 Open-Source Software
 
